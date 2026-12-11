@@ -1,0 +1,1 @@
+const {service,need}=require('./common');service('payment',3006,{},(r,d,s)=>r('post','/',({body:b})=>{need(['UPI','Card','COD'].includes(b.method)&&b.amount>0,'Invalid payment');if(!d[b.orderId]){d[b.orderId]={method:b.method,amount:b.amount,status:b.method==='COD'?'Pending cash payment':'Simulated paid'};s();}return d[b.orderId];}));

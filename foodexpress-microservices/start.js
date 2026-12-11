@@ -1,0 +1,1 @@
+const {spawn}=require('child_process');const names=['users','restaurants','menu','cart','orders','payment','tracking','delivery','gateway'];const children=names.map(n=>spawn(process.execPath,[n+'.js'],{stdio:'inherit',cwd:__dirname}));function stop(){children.forEach(c=>c.kill());}process.on('SIGINT',stop);process.on('SIGTERM',stop);

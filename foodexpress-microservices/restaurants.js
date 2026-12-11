@@ -1,0 +1,1 @@
+const {service}=require('./common');service('restaurants',3002,[{id:1,name:'Spice Route',type:'South Indian'},{id:2,name:'Pizza Corner',type:'Italian'},{id:3,name:'Burger Hub',type:'Fast food'}],(r,d)=>r('get','/',()=>d));
