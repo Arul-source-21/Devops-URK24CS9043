@@ -1,1 +1,0 @@
-{"name":"foodexpress-microservices","version":"1.0.0","private":true,"scripts":{"start":"node start.js"},"dependencies":{"express":"^4.21.2"}}

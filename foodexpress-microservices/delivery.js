@@ -1,1 +1,0 @@
-const {service,need}=require('./common');service('delivery',3008,{},(r,d,s)=>{r('get','/:id',q=>({agent:d[q.params.id]||'Not assigned'}));r('post','/:id',q=>{need(['Arun','Priya','Kiran'].includes(q.body.agent),'Select an agent');d[q.params.id]=q.body.agent;s();return {agent:q.body.agent};});});
